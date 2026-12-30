@@ -28,6 +28,9 @@ wget "https://github.com/umn-msi-lmnp/cephtools/releases/download/${CEPHTOOLS_VE
 
 # Extract the tar.gz file
 tar -xzf "cephtools-${CEPHTOOLS_VERSION}.tar.gz"
+
+# Grant group read/write (and execute on directories/executables)
+chmod -R g+rwX "cephtools-${CEPHTOOLS_VERSION}" "cephtools-${CEPHTOOLS_VERSION}.tar.gz"
 ```
 
 ### Load the cephtools module
